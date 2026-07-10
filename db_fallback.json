@@ -1,0 +1,79 @@
+{
+  "merchants": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "business_name": "VividBill Tech Corp",
+      "email": "billing@vividbill.io",
+      "created_at": "2026-07-10T03:00:00Z"
+    }
+  ],
+  "themes": [
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "merchant_id": "00000000-0000-0000-0000-000000000001",
+      "font_family": "Inter",
+      "primary_color": "#3B82F6",
+      "secondary_color": "#1F2937",
+      "border_radius": "6px",
+      "layout_style": "modern",
+      "logo_url": null,
+      "is_active": true,
+      "updated_at": "2026-07-10T02:52:55.020Z"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "d3b07384-d113-4ec5-a50d-6e42b26027a1",
+      "merchant_id": "00000000-0000-0000-0000-000000000001",
+      "invoice_number": "INV-2026-001",
+      "customer_name": "Alice Johnson",
+      "customer_email": "alice@johnson.dev",
+      "amount_cents": 12500,
+      "currency": "USD",
+      "status": "paid",
+      "created_at": "2026-07-08T10:00:00Z",
+      "due_date": "2026-07-22T10:00:00Z",
+      "hmac_signature": "343af51e4a951b962fa251e67ca22616d9e0b944ba426ff86978ca528e76a9b3"
+    },
+    {
+      "id": "e6f18392-f672-4682-990c-a11122233344",
+      "merchant_id": "00000000-0000-0000-0000-000000000001",
+      "invoice_number": "INV-2026-002",
+      "customer_name": "Bob Smith",
+      "customer_email": "bob@smith.io",
+      "amount_cents": 4999,
+      "currency": "USD",
+      "status": "paid",
+      "created_at": "2026-07-09T14:30:00Z",
+      "due_date": "2026-07-23T14:30:00Z",
+      "hmac_signature": "33fbcd59e811a610a72720bff1c2e5adb275575553d786ee2c2756b4580845ac"
+    },
+    {
+      "id": "a5e78399-c891-4d1a-b67f-c123456789ab",
+      "merchant_id": "00000000-0000-0000-0000-000000000001",
+      "invoice_number": "INV-2026-003",
+      "customer_name": "Charlie Brown",
+      "customer_email": "charlie@peanut.co",
+      "amount_cents": 75000,
+      "currency": "USD",
+      "status": "overdue",
+      "created_at": "2026-06-25T09:00:00Z",
+      "due_date": "2026-07-05T09:00:00Z",
+      "hmac_signature": "f40da5fccbeaebf8926638991480c74c2f37e23a8efa0bc5b7c1a9c9a20a0d00"
+    },
+    {
+      "id": "a93206bf-659c-42ab-9cae-c84a02812171",
+      "merchant_id": "00000000-0000-0000-0000-000000000001",
+      "invoice_number": "INV-2026-547",
+      "customer_name": "Mr Adamu",
+      "customer_email": "adamu@gmail.com",
+      "amount_cents": 120000,
+      "currency": "USD",
+      "status": "unpaid",
+      "due_date": "2026-07-24T00:00:00.000Z",
+      "hmac_signature": "814a82959e427d2c525862e87634c69f506f12f70a81abdc8b9dc9fee43daa9d",
+      "created_at": "2026-07-10T02:52:20.347Z"
+    }
+  ],
+  "tamperCount": 0
+}
